@@ -9,16 +9,16 @@ But, we have a huge problem by doing it, Microsoft only allow the distribution o
 ### 1. The application processes text
 > The exception is code editors
 
-In that case, it's very simple, just ** don't ** package fonts, but why?
+In that case, it's very simple, just **don't** package fonts, but why?
 
 
 > Wine can handle fonts outside bottle so in these case the better aproach is tell user to install the "MS Core Fonts"
 
-This case applies any software that's treat text as graphics too, like image editors, slide software, Text processor, etc...
+This case applies to any software that's treat text as graphics too, like image editors, slide software, Text processor, etc...
 
-### 2. The application needs a specific font
+### 2. The application needs a specific font for UI proposites
 
-In this situation you must package only the needed font, for example, VisualG (a code editor) depends of "Courier New", to package only "Courier New" just replace "corefonts" with "courier":
+In this situation you must package only the needed font for displaying content, for example, VisualG (a code editor) depends of "Courier New", to package only "Courier New" just replace "corefonts" with "courier":
 
 ```bash
 ./Wine-*-x86_64.AppImage winetricks "My Bottle" courier
